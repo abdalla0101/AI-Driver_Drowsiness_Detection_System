@@ -1,5 +1,0 @@
-torch
-onnx
-onnxscript
-pillow
-numpy
